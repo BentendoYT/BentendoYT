@@ -13,7 +13,7 @@
 <p align="center">
   Fun fact: 2026 is
   <!-- YEAR_PROGRESS_START -->
-  ████████████████████████████░░ 94.51%
+  ████████████████████████████░░ 94.77%
   <!-- YEAR_PROGRESS_END -->
   over.
 </p>
